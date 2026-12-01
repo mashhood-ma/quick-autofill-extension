@@ -60,6 +60,14 @@ quick-autofill-extension/
 - Keyboard shortcuts
 - Per-site autofill rules
 
+## Testing
+
+Run the autofill regression tests with Node.js's built-in test runner (no dependencies required):
+
+```bash
+node --test tests/content.test.cjs
+```
+
 ## License
 
 MIT License

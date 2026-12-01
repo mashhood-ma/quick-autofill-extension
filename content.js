@@ -61,7 +61,8 @@
   }
 
   function detectProfileKey(el) {
-    const hints = collectFieldHints(el);
+    // Account usernames are not personal-name hints.
+    const hints = collectFieldHints(el).replace(/user[\s_-]*name/g, "");
 
     for (const [profileKey, patterns] of Object.entries(FIELD_MAP)) {
       for (const pattern of patterns) {
